@@ -531,7 +531,7 @@ function stageGo(i){
 }
 function stageAuto(){
   clearInterval(stageTimer);
-  stageTimer = setInterval(function(){ stageGo(stageIdx+1); }, 6500);
+  stageTimer = setInterval(function(){ stageGo(stageIdx+1); }, 4500);
 }
 
 function renderProducts(){
@@ -599,7 +599,7 @@ function openDetail(i){
 function dAuto(){
   clearInterval(dTimer);
   if(state.products[dIdx].slides.length > 1)
-    dTimer = setInterval(function(){ slideGo(dSlide+1); }, 6000);
+    dTimer = setInterval(function(){ slideGo(dSlide+1); }, 4500);
 }
 function slideGo(j){
   var p = state.products[dIdx];
