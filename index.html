@@ -75,7 +75,7 @@ header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--card)
 .stage-card{position:relative;border-radius:28px;overflow:hidden;background:#fff;box-shadow:0 30px 70px rgba(0,20,50,.45);
   border:6px solid rgba(255,255,255,.85);cursor:pointer;text-align:left;padding:0;width:100%}
 .stage-img{display:block;position:relative;height:480px;background:#fff}
-.stage-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:18px;opacity:0;transform:scale(1.03);transition:opacity 1.4s ease,transform 2.2s ease}
+.stage-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;padding:0;opacity:0;transform:scale(1.03);transition:opacity 1.4s ease,transform 2.2s ease}
 .stage-img img.on{opacity:1;transform:scale(1)}
  .stage-cap{position:absolute;left:0;right:0;bottom:0;padding:44px 22px 18px;color:#fff;
   background:linear-gradient(transparent,rgba(2,35,66,.88));display:flex;align-items:flex-end;gap:14px}
@@ -110,20 +110,8 @@ section{padding:72px 0 8px}
   display:flex;flex-direction:column;transition:transform .2s}
 .card:hover{transform:translateY(-4px)}
 .card-media{position:relative;height:300px;background:#fff;cursor:pointer;border:0;padding:0;width:100%}
-.card-media img{width:100%;height:100%;object-fit:contain;padding:16px}
+.card-media img{width:100%;height:100%;object-fit:cover;object-position:center;padding:0}
 /* bottle sizes shown to scale: 500 ml smallest, then 1.5 L, 6 L, 19 L largest */
-.stage-img img.img-p500{padding:96px 18px}
-.stage-img img.img-p15{padding:52px 18px}
-.stage-img img.img-p6{padding:28px 18px}
-.stage-img img.img-p19n,.stage-img img.img-p19s{padding:12px 18px}
-.card-media img.img-p500{padding:58px 16px}
-.card-media img.img-p15{padding:30px 16px}
-.card-media img.img-p6{padding:16px 16px}
-.card-media img.img-p19n,.card-media img.img-p19s{padding:6px 16px}
-.show-img img.img-p500{padding:88px 16px}
-.show-img img.img-p15{padding:48px 16px}
-.show-img img.img-p6{padding:24px 16px}
-.show-img img.img-p19n,.show-img img.img-p19s{padding:10px 16px}
 .badge{position:absolute;top:14px;left:14px;background:var(--red);color:#fff;font-weight:800;font-size:.78rem;
   padding:6px 12px;border-radius:999px;letter-spacing:.03em;z-index:2}
 .badge.free{left:auto;right:14px;background:var(--green)}
@@ -191,7 +179,7 @@ section{padding:72px 0 8px}
 .reviews-empty .big-stars{color:var(--gold);font-size:2rem;letter-spacing:6px}
 .reviews-empty h3{font-size:1.55rem;margin:14px 0 8px}
 .reviews-empty p{color:var(--muted);line-height:1.6;margin:0 auto;max-width:26rem}
-@media(max-width:960px){.reviews-layout{grid-template-columns:1fr}}
+@media(max-width:1100px){.reviews-layout{grid-template-columns:1fr}}
 
 /* steps + contact */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
@@ -260,7 +248,7 @@ footer{padding:38px 0 30px;color:var(--muted);text-align:center;font-size:.95rem
   z-index:120;opacity:0;pointer-events:none;transition:all .3s;box-shadow:var(--shadow);text-align:center;max-width:92vw}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
-@media(max-width:960px){
+@media(max-width:1100px){
   .hero-grid{grid-template-columns:1fr;padding-top:42px;padding-bottom:78px;gap:34px}
   .stage-img{height:420px}
   .grid{grid-template-columns:repeat(2,1fr)}
@@ -269,7 +257,7 @@ footer{padding:38px 0 30px;color:var(--muted);text-align:center;font-size:.95rem
   .steps{grid-template-columns:1fr}
   .nav nav a:not(.btn){display:none}
 }
-@media(max-width:640px){
+@media(max-width:700px){
   .grid{grid-template-columns:1fr}
   .card-media{height:320px}
   section{padding-top:54px}
